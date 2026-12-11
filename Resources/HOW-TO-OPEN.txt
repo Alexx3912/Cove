@@ -1,0 +1,25 @@
+Cove — a second macOS in a window
+=================================
+
+What you need
+  - A Mac with Apple Silicon (M1 or newer). Intel Macs are not supported.
+  - macOS 14 or newer.
+  - About 70 GB of free disk space.
+
+Use it
+  1. Drag Cove into your Applications folder, then open it.
+  2. If macOS is already in the list, click Start next to it.
+     Otherwise click "Download and Install macOS". Cove downloads macOS
+     straight from Apple (about 25 GB) and sets it up. This usually takes
+     30–90 minutes; keep your Mac plugged in.
+  3. The first start shows the normal "set up your Mac" screens, where you
+     make your own account.
+
+If macOS says Cove "can't be opened"
+  Cove isn't from the App Store, so macOS asks you to confirm once.
+  Open System Settings > Privacy & Security, scroll down and click
+  "Open Anyway" next to Cove.
+
+Privacy
+  Everything stays on your Mac. Cove has no accounts, no tracking
+  and only connects to Apple to download macOS.
